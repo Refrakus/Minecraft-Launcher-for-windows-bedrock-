@@ -1,2 +1,2 @@
 # Minecraft-Launcher-for-windows-bedrock-
-This app will allow you to enter Minecraft Bedrock without entering the official launcher, but directly.
+This app will allow you to enter minecraft bedrock without going to the official launcher and directly. I consider this a convenient and economical solution. To work with the app, you need to buy the game (the launcher has a link that leads to the official minecraft website) and download through the official launcher, after which you can safely use my launcher.
