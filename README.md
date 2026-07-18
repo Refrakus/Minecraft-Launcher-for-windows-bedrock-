@@ -3,3 +3,7 @@ This app will allow you to enter minecraft bedrock without going to the official
 
 After installing the application, a window will appear where it will be written: Press ENTER (or OK) to start downloading...
 after that, the launcher itself will appear on your desktop. Enjoy the Game!
+
+
+IMPORTANT! My setup broke, so I've uploaded the finished .exe file to Mega. You'll find the link below.
+https://mega.nz/file/XDpXzaTC#tMAtBbGi8lcOSupAPFFpATXtdIbZog60Zlm6rUWr3lI
